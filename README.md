@@ -1,2 +1,15 @@
-# Mira-Jellylegs
-Mira Jelly legs is a jelly legs plugin that grants users a toggle on/off for fall damage
+# MiraJellylegs
+
+Persistent per-player fall-damage toggle.
+
+- `/jellylegs` toggles the feature
+- ON = zero fall damage anywhere
+- OFF = normal fall damage
+- state persists across restarts
+
+Permission: `mirajellylegs.use`
+
+Requires MiraCore.
+
+Release: https://github.com/FiveSOCE/Mira-Jellylegs/releases/tag/v0.1.0
+SHA-256: `5886967376b66f092f1eb601b75433de09f353d538b52cdfc593010f817acbc9`
