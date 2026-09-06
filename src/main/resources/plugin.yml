@@ -1,0 +1,15 @@
+name: MiraJellylegs
+version: ${version}
+main: gg.mira.jellylegs.MiraJellylegsPlugin
+api-version: '1.21'
+author: FiveSOCE
+description: Persistent per-player fall-damage toggle.
+depend: [MiraCore]
+commands:
+  jellylegs:
+    description: Toggle all fall damage on or off for yourself.
+    usage: /jellylegs
+    permission: mirajellylegs.use
+permissions:
+  mirajellylegs.use:
+    default: true
