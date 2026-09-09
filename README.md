@@ -1,3 +1,9 @@
+## Download
+
+Latest compatibility release (v0.1.1):
+
+https://github.com/FiveSOCE/Mira-Jellylegs/releases/download/v0.1.1/MiraJellylegs-0.1.1.jar
+
 # MiraJellylegs
 
 Persistent per-player fall-damage toggle.
