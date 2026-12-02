@@ -1,6 +1,7 @@
-name: MiraJellylegs
+name: ValkyriaJellylegs
+provides: [MiraJellylegs]
 version: ${version}
-main: gg.mira.jellylegs.MiraJellylegsPlugin
+main: gg.valkyria.jellylegs.ValkyriaJellylegsPlugin
 api-version: '1.21'
 author: FiveSOCE
 description: Persistent per-player fall-damage toggle.
@@ -13,3 +14,7 @@ commands:
 permissions:
   mirajellylegs.use:
     default: true
+  valkyriajellylegs.use:
+    default: false
+    children:
+      mirajellylegs.use: true

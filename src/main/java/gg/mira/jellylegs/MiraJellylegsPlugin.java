@@ -14,7 +14,7 @@ import java.io.File;
 import java.io.IOException;
 import java.util.*;
 
-public final class MiraJellylegsPlugin extends JavaPlugin implements Listener, CommandExecutor {
+public class MiraJellylegsPlugin extends JavaPlugin implements Listener, CommandExecutor {
     private final Set<UUID> enabled = new HashSet<>();
     private File dataFile;
     private MiraCore core;
@@ -29,7 +29,7 @@ public final class MiraJellylegsPlugin extends JavaPlugin implements Listener, C
         PluginCommand command = getCommand("jellylegs");
         if (command == null) throw new IllegalStateException("jellylegs command missing");
         command.setExecutor(this);
-        core.modules().register(this, "MiraJellylegs");
+        core.modules().register(this, "ValkyriaJellylegs");
     }
 
     @Override
